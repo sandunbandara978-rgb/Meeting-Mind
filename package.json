@@ -1,0 +1,10 @@
+{
+  "name": "meetingmind-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build:client": "node init && npm run build --prefix client",
+    "build:server": "node init && npm run build --prefix server",
+    "build": "node init && npm run build:client && npm run build:server"
+  }
+}
